@@ -6,7 +6,7 @@
 
 ## Blazor
 The project assignment states we should use MVC, so if we want to use Blazor we can look at these resources: 
-* [Integrating Blazor into existing ASP.NET Core Applications][https://visualstudiomagazine.com/articles/2019/05/01/integrating-blazor-aspnet-core.aspx)
+* [Integrating Blazor into existing ASP.NET Core Applications](https://visualstudiomagazine.com/articles/2019/05/01/integrating-blazor-aspnet-core.aspx)
 * [Using Blazor Components in ASP.NET Core MVC](https://chrissainty.com/using-blazor-components-in-an-existing-mvc-application/)
 
 
@@ -28,4 +28,4 @@ supports either Material, Bootstrap, Bulma or eFrolic styling.
 
 ## Tools
 ### Collaboration
-* [BlazorFiddle] (https://blazorfiddle.com/)
+* [BlazorFiddle](https://blazorfiddle.com/)
