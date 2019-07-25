@@ -1,3 +1,6 @@
+# Reading List
+* [ASP.NET Core and Blazor updates in .NET Core 3.0 Preview 7](https://devblogs.microsoft.com/aspnet/asp-net-core-and-blazor-updates-in-net-core-3-0-preview-7/)
+
 ## Blazor
 The project assignment states we should use MVC, so if we want to use Blazor we can look at these resources: 
 * [Integrating Blazor into existing ASP.NET Core Applications](https://visualstudiomagazine.com/articles/2019/05/01/integrating-blazor-aspnet-core.aspx)
@@ -8,9 +11,9 @@ The project assignment states we should use MVC, so if we want to use Blazor we 
 
 ### Prebuilt Components
 Choose one of:
-* https://github.com/SamProf/MatBlazor (Material Styling)
+* https://github.com/SamProf/MatBlazor (Material styling)
 * https://github.com/stsrki/blazorise
-> Supports either Material, Bootstrap, Bulma or eFrolic styling.
+supports either Material, Bootstrap, Bulma or eFrolic styling.
 
 ### State Management alternatives
 * [NObservable, similar to MobX] (https://github.com/kekekeks/NObservable)
