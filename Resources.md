@@ -1,6 +1,7 @@
 # Reading List
 
 ## Low priority
+* [Blazor Tutorials](https://github.com/AdrienTorris/awesome-blazor#tutorials)
 * [Announcing .NET Core 3.0 Preview 7](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0-preview-7/)
 * [ASP.NET Core and Blazor updates in .NET Core 3.0 Preview 7](https://devblogs.microsoft.com/aspnet/asp-net-core-and-blazor-updates-in-net-core-3-0-preview-7/)
 
