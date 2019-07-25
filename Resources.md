@@ -24,9 +24,9 @@ supports either Material, Bootstrap, Bulma or eFrolic styling.
 ### [Logging](https://github.com/BlazorExtensions/Logging)
 ### Misc libraries
 * [Blazor Extensions](https://github.com/BlazorExtensions)
-* [Hotkeys](https://github.com/jsakamoto/Toolbelt.Blazor.Hotkeys)
+* [Hotkeys](https://github.com/jsakamoto/Toolbelt.Blazor.Hotkeys) - unfortunately lacks support for server-side blazor
 * 
 
 ## Tools
 ### Collaboration
-* [BlazorFiddle](https://blazorfiddle.com/)
+* [BlazorFiddle, a coding playground.](https://blazorfiddle.com/)
