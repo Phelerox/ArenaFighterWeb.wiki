@@ -10,7 +10,7 @@ The project assignment states we should use MVC, so if we want to use Blazor we 
 Choose one of:
 * https://github.com/SamProf/MatBlazor (Material Styling)
 * https://github.com/stsrki/blazorise
-** Supports either Material, Bootstrap, Bulma or eFrolic styling.
+> Supports either Material, Bootstrap, Bulma or eFrolic styling.
 
 ### State Management alternatives
 * [NObservable, similar to MobX] (https://github.com/kekekeks/NObservable)
