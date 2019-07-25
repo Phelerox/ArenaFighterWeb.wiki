@@ -1,9 +1,12 @@
 # Reading List
+
+##Low priority
+* [Announcing .NET Core 3.0 Preview 7](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0-preview-7/)
 * [ASP.NET Core and Blazor updates in .NET Core 3.0 Preview 7](https://devblogs.microsoft.com/aspnet/asp-net-core-and-blazor-updates-in-net-core-3-0-preview-7/)
 
 ## Blazor
 The project assignment states we should use MVC, so if we want to use Blazor we can look at these resources: 
-* [Integrating Blazor into existing ASP.NET Core Applications](https://visualstudiomagazine.com/articles/2019/05/01/integrating-blazor-aspnet-core.aspx)
+* [Integrating Blazor into existing ASP.NET Core Applications][https://visualstudiomagazine.com/articles/2019/05/01/integrating-blazor-aspnet-core.aspx)
 * [Using Blazor Components in ASP.NET Core MVC](https://chrissainty.com/using-blazor-components-in-an-existing-mvc-application/)
 
 
@@ -16,11 +19,11 @@ Choose one of:
 supports either Material, Bootstrap, Bulma or eFrolic styling.
 
 ### State Management alternatives
-* [NObservable, similar to MobX] (https://github.com/kekekeks/NObservable)
-### [Logging] (https://github.com/BlazorExtensions/Logging)
+* [NObservable, similar to MobX](https://github.com/kekekeks/NObservable)
+### [Logging](https://github.com/BlazorExtensions/Logging)
 ### Misc libraries
-* [Blazor Extensions] (https://github.com/BlazorExtensions)
-* [Hotkeys] (https://github.com/jsakamoto/Toolbelt.Blazor.Hotkeys)
+* [Blazor Extensions](https://github.com/BlazorExtensions)
+* [Hotkeys](https://github.com/jsakamoto/Toolbelt.Blazor.Hotkeys)
 * 
 
 ## Tools
