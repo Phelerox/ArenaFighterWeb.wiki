@@ -5,3 +5,21 @@ The project assignment states we should use MVC, so if we want to use Blazor we 
 
 
 [Dynamically building UI in Blazor Components](https://visualstudiomagazine.com/articles/2019/07/19/how-to-dynamically-build.aspx)
+
+### Prebuilt Components
+Choose one of:
+* https://github.com/SamProf/MatBlazor (Material Styling)
+* https://github.com/stsrki/blazorise
+** Supports either Material, Bootstrap, Bulma or eFrolic styling.
+
+### State Management alternatives
+* [NObservable, similar to MobX] (https://github.com/kekekeks/NObservable)
+### [Logging] (https://github.com/BlazorExtensions/Logging)
+### Misc libraries
+* [Blazor Extensions] (https://github.com/BlazorExtensions)
+* [Hotkeys] (https://github.com/jsakamoto/Toolbelt.Blazor.Hotkeys)
+* 
+
+## Tools
+### Collaboration
+* [BlazorFiddle] (https://blazorfiddle.com/)
