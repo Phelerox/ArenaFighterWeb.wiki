@@ -19,6 +19,8 @@ Choose one of:
 * https://github.com/stsrki/blazorise
 supports either Material, Bootstrap, Bulma or eFrolic styling.
 
+### CSS
+* [CSSBuilder](https://github.com/EdCharbeneau/CssBuilder) - flexible way to dynamically add css classes
 ### State Management alternatives
 * [NObservable, similar to MobX](https://github.com/kekekeks/NObservable)
 ### [Logging](https://github.com/BlazorExtensions/Logging)
